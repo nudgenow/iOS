@@ -12,8 +12,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: packageName,
-            url: "https://github.com/nudgenow/iOS/raw/refs/tags/12.0.6/Nudgecore_iOS.xcframework.zip",
-            checksum: "d3cef91d3e3754981560d97cb352d27f539f014fc07a5d59cae6d7b507eb84d7"
+            url: "https://github.com/nudgenow/iOS/raw/refs/tags/12.0.7/Nudgecore_iOS.xcframework.zip",
+            checksum: "e644d759471fa41c9d2a39fe5827d31a3e1339ab359d4706ed75393bfc02b191"
         )
     ]
 )
